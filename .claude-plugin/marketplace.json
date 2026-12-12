@@ -1,0 +1,17 @@
+{
+  "name": "busymail",
+  "owner": {
+    "name": "Busymail",
+    "url": "https://busymail.app"
+  },
+  "description": "Busymail's Claude Code plugin: the hosted Busymail MCP server, installed with a token prompt.",
+  "plugins": [
+    {
+      "name": "busymail",
+      "source": "./",
+      "description": "Connect Claude Code to your Busymail mailbox over MCP.",
+      "category": "productivity",
+      "tags": ["mcp", "email", "imap"]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "busymail",
+  "displayName": "Busymail",
+  "version": "0.1.0",
+  "description": "Connect Claude Code to your Busymail mailbox over MCP: read, search and organise mail, and every message the agent writes waits in your approval queue.",
+  "author": {
+    "name": "Busymail",
+    "url": "https://busymail.app"
+  },
+  "homepage": "https://busymail.app/mcp-setup",
+  "keywords": ["mcp", "email", "imap", "approval-queue"],
+  "userConfig": {
+    "token": {
+      "type": "string",
+      "title": "Busymail MCP token",
+      "description": "Create a token in Busymail under Settings, then paste it here. It is stored in your system credential store.",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "busymail": {
+      "type": "http",
+      "url": "https://busymail.app/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.token}"
+      }
+    }
+  }
+}
