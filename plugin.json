@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "busymail",
   "version": "1.0.0",
-  "description": "Email for you and your agent: read, search and organise the mailbox you already have from ChatGPT, and every message the agent writes waits in your approval queue.",
+  "description": "Email for you and your agent: read, search and organise the mailbox you already have from any MCP client, and every message the agent writes waits in your approval queue.",
   "author": {
     "name": "Busymail",
     "email": "support@busymail.app",
