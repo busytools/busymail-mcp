@@ -12,7 +12,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/busytools/busymail-mcp.git",
-        "sha": "6e1cb50417957d6256d495ae3425714fe14ec6d3"
+        "sha": "b1f6f4a1081369e5536a14a6681474350a2767de"
       },
       "homepage": "https://busymail.app",
       "keywords": ["busymail", "email", "email mcp", "imap", "imap mcp", "inbox"],
