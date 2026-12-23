@@ -3,20 +3,7 @@
   "mcpServers": {
     "busymail": {
       "type": "streamable-http",
-      "url": "https://busymail.app/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth",
-            "authorizationUrl": "https://busymail.app/oauth/authorize",
-            "tokenUrl": "https://busymail.app/oauth/token",
-            "client": {
-              "mode": "dcr"
-            },
-            "registrationUrl": "https://busymail.app/oauth/register"
-          }
-        }
-      }
+      "url": "https://busymail.app/mcp"
     }
   }
 }
