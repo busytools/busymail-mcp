@@ -2,9 +2,9 @@
 
 Busymail connects to your email accounts over IMAP and SMTP, stores your mail, and lets scoped
 tokens give AI clients access to it. This repository publishes the client-side pieces: the
-connection script served at busymail.app/mcp-shim and the Claude Code and Codex plugin packages. It
-stores no mail and holds no accounts. A bug in the shim or the plugin packages can expose somebody's
-mailbox, so we want to hear about it.
+connection script served at busymail.app/mcp-shim and the plugin packages for Claude Code, Codex,
+Cursor, VS Code and other MCP clients. It stores no mail and holds no accounts. A bug in the shim or
+the plugin packages can expose somebody's mailbox, so we want to hear about it.
 
 Last updated: 23 December 2026.
 
@@ -33,17 +33,18 @@ If you want to send something sensitive, ask us first and we will work out how.
 
 - The connection script in this repository (`mcp-shim.mjs`), the copy served at
   busymail.app/mcp-shim, and the files it reads and writes on your machine.
-- The Claude Code and Codex plugin packages in this repository, their manifests, and the install
-  instructions in the README.
+- The plugin packages in this repository, their manifests, and the install instructions in the
+  README.
 - The Busymail service these connect to, at busymail.app: the MCP endpoint at busymail.app/mcp,
   the tokens that authenticate it, and how Busymail handles IMAP and SMTP credentials.
 
 ## What is not in scope
 
-- **Services we do not control.** The AI clients that load the plugin packages (Claude Code, Codex),
-  the host and edge providers behind busymail.app (Railway, Cloudflare), and any other third-party
-  service run their own security programmes, and the vendor is who can fix an issue in one of them.
-  We still want to hear from you if our use of one of them is what makes it exploitable.
+- **Services we do not control.** The AI clients that load the plugin packages (Claude Code, Codex,
+  Cursor, VS Code and other MCP clients), the host and edge providers behind busymail.app (Railway,
+  Cloudflare), and any other third-party service run their own security programmes, and the vendor
+  is who can fix an issue in one of them. We still want to hear from you if our use of one of them
+  is what makes it exploitable.
 - **A dependency's CVE with no reachable path in our code.** Published advisories against the
   runtime and dependencies we rely on already reach us, and a report that only repeats one is not
   lost work. What does help is naming the code path in the shim or the plugin packages that reaches
