@@ -17,7 +17,6 @@
     "category": "Productivity",
     "capabilities": ["Read email", "Search email", "Organise email", "Queue drafts"],
     "websiteURL": "https://busymail.app",
-    "supportURL": "https://busymail.app/support",
     "privacyPolicyURL": "https://busymail.app/privacy",
     "termsOfServiceURL": "https://busymail.app/terms",
     "defaultPrompt": [
@@ -26,7 +25,6 @@
       "Find the latest invoice from this sender."
     ],
     "brandColor": "#6366F1",
-    "brandColorDark": "#818CF8",
     "composerIcon": "./assets/icon.png",
     "logo": "./assets/logo.png"
   }
