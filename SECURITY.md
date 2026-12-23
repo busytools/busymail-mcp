@@ -45,10 +45,11 @@ If you want to send something sensitive, ask us first and we will work out how.
   Cloudflare), and any other third-party service run their own security programmes, and the vendor
   is who can fix an issue in one of them. We still want to hear from you if our use of one of them
   is what makes it exploitable.
-- **A dependency's CVE with no reachable path in our code.** Published advisories against the
-  runtime and dependencies we rely on already reach us, and a report that only repeats one is not
-  lost work. What does help is naming the code path in the shim or the plugin packages that reaches
-  the vulnerable code, and why it is exploitable there.
+- **A dependency's CVE with no reachable path in our code.** This repository declares no
+  dependencies (the shim uses only Node.js built-in modules), so published advisories against the
+  runtime or a dependency do not reach us automatically. A report that only repeats one is still
+  read, but what helps is naming the code path in the shim or the plugin packages that reaches the
+  vulnerable code, and why it is exploitable there.
 - **A device or account that is already compromised.** Someone with your unlocked device, a
   malicious extension already installed in your browser, or your password already in hand is not a
   vulnerability in Busymail.
