@@ -9,6 +9,8 @@
     "url": "https://busymail.app"
   },
   "homepage": "https://busymail.app",
+  "repository": "https://github.com/busytools/busymail-mcp",
+  "license": "MIT",
   "keywords": ["email", "imap", "mcp", "inbox", "approval-queue", "productivity"],
   "extensions": {
     "com.openai": {
