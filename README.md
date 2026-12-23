@@ -44,6 +44,8 @@ The file served at https://busymail.app/mcp-shim is the source of truth and this
 
 Claude Code users can install the plugin instead with `/plugin marketplace add busytools/busymail-mcp`; the steps are in [.claude-plugin/README.md](.claude-plugin/README.md).
 
+Codex users can install the plugin instead with `codex plugin marketplace add busytools/busymail-mcp`, then `codex plugin add busymail@busymail`; Codex signs in through Busymail's OAuth consent screen.
+
 ## What it does with files
 
 **Attaching.** `send_email` takes an `attachments` array. Give an attachment a `path` instead of `content_base64` and the shim reads that file on your machine, encodes it, and forwards the call. Give both and it refuses rather than picking one. A path that is not a regular file is reported back, not retried.
