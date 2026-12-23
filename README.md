@@ -68,7 +68,7 @@ Claude Code users can install the plugin instead with `/plugin marketplace add b
 
 The root `mcp.json` deliberately omits `extensions["com.openai"].auth`. Codex's Agent Plugin MCP parser rejects unknown server fields (`AgentPluginMcpServer` uses `deny_unknown_fields`), so with that block present `plugin/read` returned `mcpServers: []` and the plugin exposed no tools in Codex; the agent-plugins.org 1.0.0 `mcp.schema.json` also sets `additionalProperties: false`.
 
-OAuth discovery does not depend on the block. An anonymous `tools/call` to https://busymail.app/mcp returns 401 with `WWW-Authenticate: Bearer resource_metadata="https://busymail.app/.well-known/oauth-protected-resource"`, and both `/.well-known/oauth-protected-resource` and `/.well-known/oauth-authorization-server` answer 200 with the authorize, token and registration endpoints.
+OAuth discovery does not depend on the block. An anonymous `tools/call` to https://busymail.app/mcp returns 401 with `WWW-Authenticate: Bearer resource_metadata="https://busymail.app/.well-known/oauth-protected-resource"`, and both `/.well-known/oauth-protected-resource` and `/.well-known/oauth-authorization-server` answer 200; the authorization-server document advertises the authorize, token and registration endpoints.
 
 OpenAI's public-submission docs still ask for `extensions["com.openai"].auth` in `mcp.json` (and `.mcp.json` for Codex). A ChatGPT directory submission built from this manifest needs that block added separately, or OpenAI needs to settle the conflict (openai/codex#68669).
 
