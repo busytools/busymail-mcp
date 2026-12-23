@@ -121,7 +121,7 @@ for (const signal of ['SIGINT', 'SIGTERM', 'SIGHUP']) {
 
 function startShim(url) {
     const child = spawn(process.execPath, [SHIM], {
-        env: { ...process.env, BUSYMAIL_MCP_URL: url, BUSYMAIL_TOKEN: 'bmail_test_token' },
+        env: { ...process.env, BUSYMAIL_MCP_URL: url, BUSYMAIL_TOKEN: 'example-token-value' },
         stdio: ['pipe', 'pipe', 'pipe'],
     });
     spawned.add(child);
@@ -590,7 +590,7 @@ test('a download writes the bytes to a file this machine picked and answers with
     // It went to the byte route with the token, and never to the JSON-RPC endpoint.
     assert.equal(up.received.length, 0, 'a download is not a tool call the server answers');
     assert.equal(up.fetched.at(-1).id, ATTACHMENT_ID);
-    assert.equal(up.fetched.at(-1).headers.authorization, 'Bearer bmail_test_token');
+    assert.equal(up.fetched.at(-1).headers.authorization, 'Bearer example-token-value');
 });
 
 test('tools/list advertises the download without disturbing what the server sent', async (t) => {
@@ -922,6 +922,6 @@ test('the upstream request carries the token from the environment', async (t) =>
     await shim.request({ jsonrpc: '2.0', id: 1, method: 'tools/list' });
 
     const { headers } = up.received.at(-1);
-    assert.equal(headers.authorization, 'Bearer bmail_test_token');
+    assert.equal(headers.authorization, 'Bearer example-token-value');
     assert.equal(headers['content-type'], 'application/json');
 });
