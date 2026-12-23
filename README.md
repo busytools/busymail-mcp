@@ -72,7 +72,7 @@ Codex is OpenAI's coding agent, and it reads the repo root as an Agent Plugins 1
 
 OAuth discovery does not depend on the block. An anonymous `tools/call` to https://busymail.app/mcp returns 401 with `WWW-Authenticate: Bearer resource_metadata="https://busymail.app/.well-known/oauth-protected-resource"`, and both `/.well-known/oauth-protected-resource` and `/.well-known/oauth-authorization-server` answer 200; the authorization-server document advertises the authorize, token and registration endpoints that the removed block declared.
 
-OpenAI's public-submission docs (https://developers.openai.com/plugins/deploy/submission) still ask for `extensions["com.openai"].auth` in `mcp.json`, and for the same block in `.mcp.json` for Codex (Codex's own config file; this repo has no `.mcp.json`, which affects only a directory submission, not Codex loading the plugin). A ChatGPT directory submission built from this manifest needs that block added separately, or OpenAI needs to settle the conflict in openai/codex#68669.
+OpenAI's public-submission docs (https://developers.openai.com/plugins/deploy/submission) still ask for `extensions["com.openai"].auth` in `mcp.json`, and for the same block in `.mcp.json` for Codex (Codex's own config file; this repo's `.mcp.json` is the Grok Build plugin server config and carries no auth block, which affects only a directory submission, not Codex loading the plugin). A ChatGPT directory submission built from this manifest needs that block added separately, or OpenAI needs to settle the conflict in openai/codex#68669.
 
 ## Links
 
