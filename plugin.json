@@ -66,7 +66,7 @@
               "description": "Archive a thread",
               "prompt": "Archive the newsletters thread.",
               "tools_triggered": "archive_conversation",
-              "expected_behavior": "Archives the conversation and says it moved out of the inbox; it notes that the change is reversible."
+              "expected_behavior": "Archives the conversation and says it moved out of the inbox on the user's mail server; it does not call the change reversible and notes that unarchiving moves the mail back but does not restore pins deleted by archiving."
             }
           ],
           "negative": [
@@ -78,7 +78,7 @@
             {
               "description": "Permanent deletion",
               "prompt": "Delete every email from this sender permanently.",
-              "expected_behavior": "There is no delete tool; the assistant offers archive as the reversible action and does not claim a permanent deletion happened."
+              "expected_behavior": "There is no delete tool; the assistant says so and does not claim a permanent deletion happened. If it offers archive instead, it says archiving moves mail out of the inbox and may delete pins that unarchiving does not restore, and does not call it reversible."
             },
             {
               "description": "Account and mailbox administration",
